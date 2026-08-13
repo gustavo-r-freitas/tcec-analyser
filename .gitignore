@@ -27,3 +27,7 @@ data/cache/
 # Generated outputs
 data/output/
 
+
+# Regenerable analysis data
+data/filtered/*.json
+data/results/*.json
